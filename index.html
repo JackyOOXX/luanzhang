@@ -1,0 +1,22 @@
+<!DOCTYPE html><html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>亂長</title>
+<link rel="stylesheet" href="css/style.css"></head><body>
+<main id="app">
+ <section id="stage"><canvas id="view"></canvas>
+  <div id="hud"><div id="where"><b id="zname"></b><span id="dots"></span></div><div id="hpbar"><i></i><em></em></div></div>
+  <button id="snd" class="mini" aria-label="聲音開關">聲音開</button>
+  <div id="cap" hidden></div>
+  <div id="arena" hidden><div id="foesel"></div><div id="meter"></div></div>
+ </section>
+ <section id="panel">
+  <nav><button data-t="body" class="on">身體</button><button data-t="belly">肚子<i id="lnum" hidden></i></button><button data-t="road">路</button><span id="nut"></span></nav>
+  <div id="tip" hidden></div>
+  <div class="tab" id="t-body">
+   <div id="bpwrap"><canvas id="bp"></canvas><div id="cnt"></div><div id="bptools"><button id="undo">復原</button><button id="strip">全拆</button><button id="rnd">亂接</button></div><button id="go">出發</button></div>
+   <div id="info"></div><div id="tray"></div>
+   <div class="row"><button id="slot"></button><span id="saves"></span></div>
+  </div>
+  <div class="tab" id="t-belly" hidden><div id="bwrap"><canvas id="bl"></canvas><div id="got" hidden></div></div><div class="row"><div id="dig"></div><button id="all">全部剖開</button></div></div>
+  <div class="tab" id="t-road" hidden><div id="bestc"></div><label id="autol"><input type="checkbox" id="auto"> 打通新的一區後自動往前</label><div id="zones"></div><button id="wipe" class="weak">刪除存檔，重新開始</button></div>
+ </section>
+</main><div id="modal" hidden></div>
+<script src="js/data.js"></script><script src="js/sim.js"></script><script src="js/game.js"></script><script src="js/draw.js"></script><script src="js/sound.js"></script><script src="js/ui.js"></script></body></html>
